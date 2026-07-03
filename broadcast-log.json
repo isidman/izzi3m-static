@@ -1,0 +1,450 @@
+[
+  {
+    "tx": 16,
+    "date": "2026-05-01",
+    "signal": 65,
+    "flavour": "chromatic",
+    "decayDuration": 221
+  },
+  {
+    "tx": 17,
+    "date": "2026-05-02",
+    "signal": 51,
+    "flavour": "structural",
+    "decayDuration": 190
+  },
+  {
+    "tx": 18,
+    "date": "2026-05-03",
+    "signal": 85,
+    "flavour": "interference",
+    "decayDuration": 266
+  },
+  {
+    "tx": 19,
+    "date": "2026-05-04",
+    "signal": 93,
+    "flavour": "chromatic",
+    "decayDuration": 284
+  },
+  {
+    "tx": 20,
+    "date": "2026-05-05",
+    "signal": 94,
+    "flavour": "structural",
+    "decayDuration": 286
+  },
+  {
+    "tx": 21,
+    "date": "2026-05-06",
+    "signal": 86,
+    "flavour": "textual",
+    "decayDuration": 269
+  },
+  {
+    "tx": 22,
+    "date": "2026-05-07",
+    "signal": 85,
+    "flavour": "interference",
+    "decayDuration": 266
+  },
+  {
+    "tx": 23,
+    "date": "2026-05-08",
+    "signal": 64,
+    "flavour": "chromatic",
+    "decayDuration": 219
+  },
+  {
+    "tx": 24,
+    "date": "2026-05-09",
+    "signal": 58,
+    "flavour": "structural",
+    "decayDuration": 206
+  },
+  {
+    "tx": 25,
+    "date": "2026-05-10",
+    "signal": 89,
+    "flavour": "mixed",
+    "decayDuration": 275
+  },
+  {
+    "tx": 26,
+    "date": "2026-05-12",
+    "signal": 87,
+    "flavour": "structural",
+    "decayDuration": 270
+  },
+  {
+    "tx": 27,
+    "date": "2026-05-13",
+    "signal": 92,
+    "flavour": "textual",
+    "decayDuration": 282
+  },
+  {
+    "tx": 28,
+    "date": "2026-05-14",
+    "signal": 84,
+    "flavour": "interference",
+    "decayDuration": 264
+  },
+  {
+    "tx": 29,
+    "date": "2026-05-15",
+    "signal": 67,
+    "flavour": "chromatic",
+    "decayDuration": 226
+  },
+  {
+    "tx": 30,
+    "date": "2026-05-16",
+    "signal": 57,
+    "flavour": "structural",
+    "decayDuration": 203
+  },
+  {
+    "tx": 31,
+    "date": "2026-05-17",
+    "signal": 90,
+    "flavour": "mixed",
+    "decayDuration": 278
+  },
+  {
+    "tx": 32,
+    "date": "2026-05-18",
+    "signal": 93,
+    "flavour": "chromatic",
+    "decayDuration": 284
+  },
+  {
+    "tx": 33,
+    "date": "2026-05-19",
+    "signal": 92,
+    "flavour": "structural",
+    "decayDuration": 282
+  },
+  {
+    "tx": 34,
+    "date": "2026-05-20",
+    "signal": 87,
+    "flavour": "textual",
+    "decayDuration": 271
+  },
+  {
+    "tx": 35,
+    "date": "2026-05-21",
+    "signal": 81,
+    "flavour": "interference",
+    "decayDuration": 257
+  },
+  {
+    "tx": 36,
+    "date": "2026-05-22",
+    "signal": 67,
+    "flavour": "chromatic",
+    "decayDuration": 226
+  },
+  {
+    "tx": 37,
+    "date": "2026-05-23",
+    "signal": 59,
+    "flavour": "structural",
+    "decayDuration": 208
+  },
+  {
+    "tx": 38,
+    "date": "2026-05-24",
+    "signal": 83,
+    "flavour": "mixed",
+    "decayDuration": 262
+  },
+  {
+    "tx": 39,
+    "date": "2026-05-25",
+    "signal": 98,
+    "flavour": "mixed",
+    "decayDuration": 296
+  },
+  {
+    "tx": 40,
+    "date": "2026-05-26",
+    "signal": 92,
+    "flavour": "structural",
+    "decayDuration": 282
+  },
+  {
+    "tx": 41,
+    "date": "2026-05-27",
+    "signal": 90,
+    "flavour": "textual",
+    "decayDuration": 278
+  },
+  {
+    "tx": 42,
+    "date": "2026-05-28",
+    "signal": 84,
+    "flavour": "interference",
+    "decayDuration": 264
+  },
+  {
+    "tx": 43,
+    "date": "2026-05-29",
+    "signal": 67,
+    "flavour": "chromatic",
+    "decayDuration": 226
+  },
+  {
+    "tx": 44,
+    "date": "2026-05-30",
+    "signal": 55,
+    "flavour": "structural",
+    "decayDuration": 199
+  },
+  {
+    "tx": 45,
+    "date": "2026-05-31",
+    "signal": 53,
+    "flavour": "structural",
+    "decayDuration": 194
+  },
+  {
+    "tx": 46,
+    "date": "2026-06-01",
+    "signal": 100,
+    "flavour": "chromatic",
+    "decayDuration": 300
+  },
+  {
+    "tx": 47,
+    "date": "2026-06-02",
+    "signal": 92,
+    "flavour": "structural",
+    "decayDuration": 282
+  },
+  {
+    "tx": 48,
+    "date": "2026-06-03",
+    "signal": 83,
+    "flavour": "textual",
+    "decayDuration": 262
+  },
+  {
+    "tx": 49,
+    "date": "2026-06-04",
+    "signal": 78,
+    "flavour": "interference",
+    "decayDuration": 250
+  },
+  {
+    "tx": 50,
+    "date": "2026-06-05",
+    "signal": 62,
+    "flavour": "chromatic",
+    "decayDuration": 214
+  },
+  {
+    "tx": 51,
+    "date": "2026-06-06",
+    "signal": 54,
+    "flavour": "structural",
+    "decayDuration": 196
+  },
+  {
+    "tx": 52,
+    "date": "2026-06-07",
+    "signal": 90,
+    "flavour": "mixed",
+    "decayDuration": 278
+  },
+  {
+    "tx": 53,
+    "date": "2026-06-08",
+    "signal": 94,
+    "flavour": "chromatic",
+    "decayDuration": 286
+  },
+  {
+    "tx": 54,
+    "date": "2026-06-09",
+    "signal": 92,
+    "flavour": "structural",
+    "decayDuration": 282
+  },
+  {
+    "tx": 55,
+    "date": "2026-06-10",
+    "signal": 86,
+    "flavour": "textual",
+    "decayDuration": 268
+  },
+  {
+    "tx": 56,
+    "date": "2026-06-11",
+    "signal": 84,
+    "flavour": "interference",
+    "decayDuration": 264
+  },
+  {
+    "tx": 57,
+    "date": "2026-06-12",
+    "signal": 68,
+    "flavour": "chromatic",
+    "decayDuration": 227
+  },
+  {
+    "tx": 58,
+    "date": "2026-06-13",
+    "signal": 53,
+    "flavour": "structural",
+    "decayDuration": 194
+  },
+  {
+    "tx": 59,
+    "date": "2026-06-14",
+    "signal": 90,
+    "flavour": "mixed",
+    "decayDuration": 278
+  },
+  {
+    "tx": 59,
+    "date": "2026-06-14",
+    "signal": 85,
+    "flavour": "mixed",
+    "decayDuration": 266
+  },
+  {
+    "tx": 60,
+    "date": "2026-06-15",
+    "signal": 92,
+    "flavour": "chromatic",
+    "decayDuration": 282
+  },
+  {
+    "tx": 61,
+    "date": "2026-06-16",
+    "signal": 91,
+    "flavour": "structural",
+    "decayDuration": 280
+  },
+  {
+    "tx": 62,
+    "date": "2026-06-17",
+    "signal": 85,
+    "flavour": "textual",
+    "decayDuration": 266
+  },
+  {
+    "tx": 63,
+    "date": "2026-06-18",
+    "signal": 85,
+    "flavour": "interference",
+    "decayDuration": 266
+  },
+  {
+    "tx": 64,
+    "date": "2026-06-19",
+    "signal": 62,
+    "flavour": "chromatic",
+    "decayDuration": 214
+  },
+  {
+    "tx": 65,
+    "date": "2026-06-20",
+    "signal": 59,
+    "flavour": "structural",
+    "decayDuration": 208
+  },
+  {
+    "tx": 66,
+    "date": "2026-06-21",
+    "signal": 88,
+    "flavour": "mixed",
+    "decayDuration": 273
+  },
+  {
+    "tx": 67,
+    "date": "2026-06-22",
+    "signal": 91,
+    "flavour": "chromatic",
+    "decayDuration": 280
+  },
+  {
+    "tx": 68,
+    "date": "2026-06-23",
+    "signal": 89,
+    "flavour": "structural",
+    "decayDuration": 275
+  },
+  {
+    "tx": 69,
+    "date": "2026-06-24",
+    "signal": 94,
+    "flavour": "structural",
+    "decayDuration": 286
+  },
+  {
+    "tx": 70,
+    "date": "2026-06-25",
+    "signal": 82,
+    "flavour": "interference",
+    "decayDuration": 260
+  },
+  {
+    "tx": 71,
+    "date": "2026-06-26",
+    "signal": 69,
+    "flavour": "chromatic",
+    "decayDuration": 230
+  },
+  {
+    "tx": 72,
+    "date": "2026-06-27",
+    "signal": 53,
+    "flavour": "structural",
+    "decayDuration": 194
+  },
+  {
+    "tx": 73,
+    "date": "2026-06-28",
+    "signal": 82,
+    "flavour": "mixed",
+    "decayDuration": 260
+  },
+  {
+    "tx": 74,
+    "date": "2026-06-29",
+    "signal": 93,
+    "flavour": "chromatic",
+    "decayDuration": 284
+  },
+  {
+    "tx": 75,
+    "date": "2026-06-30",
+    "signal": 95,
+    "flavour": "structural",
+    "decayDuration": 289
+  },
+  {
+    "tx": 76,
+    "date": "2026-07-01",
+    "signal": 83,
+    "flavour": "textual",
+    "decayDuration": 262
+  },
+  {
+    "tx": 77,
+    "date": "2026-07-02",
+    "signal": 85,
+    "flavour": "textual",
+    "decayDuration": 266
+  },
+  {
+    "tx": 77,
+    "date": "2026-07-03",
+    "signal": 62,
+    "flavour": "chromatic",
+    "decayDuration": 214
+  }
+]
