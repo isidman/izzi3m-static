@@ -49,6 +49,25 @@ live at [izzi3m.izpz.studio](https://izzi3m.izpz.studio)
 
 ---
 
+## Daily Signal Automation
+
+A cron job runs at 04:00 Athens time (01:00 UTC) on the VPS hosting the site.
+Each morning it recalculates the broadcast parameters and rewrites the
+`SIGNAL_CONFIG` block in `index.html` directly — no rebuild, no redeploy.
+
+What changes daily:
+- **Signal strength** — day-of-week baseline + random jitter (weakest on Saturday, strongest on Tuesday)
+- **Decay flavour** — cycles through `chromatic`, `structural`, `textual`, `interference`, `mixed`
+- **Decay duration** — derived from signal strength (stronger signal = slower decay)
+- **TX counter** — increments each broadcast
+
+The site behaves differently depending on when you visit. Tuesday's station is strong.
+Saturday's station is already half-broken when you arrive.
+
+Logs are appended to `broadcast-log.json`.
+
+---
+
 ## license
 
 music and artwork © izzi3m — [Creative Commons BY-ND](https://creativecommons.org/licenses/by-nd/4.0/)
