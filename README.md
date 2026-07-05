@@ -30,17 +30,6 @@ served via Nginx (Docker).
 
 ---
 
-## run locally
-
-```bash
-docker build -t signal-loss .
-docker run -p 8080:80 signal-loss
-```
-
-open `http://localhost:8080`
-
----
-
 ## self-hosted
 
 deployed on Hetzner VPS via [Coolify](https://coolify.io).  
